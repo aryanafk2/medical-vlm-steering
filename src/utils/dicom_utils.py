@@ -5,17 +5,20 @@ import numpy as np
 
 def dicom_to_pil(path):
     """
-    Load DICOM image and convert to RGB PIL image
+    Convert DICOM file into RGB PIL image
     """
-
+    #load dicom file
     dcm = pydicom.dcmread(path)
-
+    #pixel array
     img = dcm.pixel_array.astype(np.float32)
 
-    # normalize
+    # normalize to 0-1
     img = (img - img.min()) / (img.max() - img.min())
 
-    # convert to uint8
+    # scale to 0-255
     img = (img * 255).astype(np.uint8)
 
-    return Image.fromarray(img).convert("RGB")
+    # convert to PIL RGB
+    image = Image.fromarray(img).convert("RGB")
+
+    return image

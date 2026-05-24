@@ -1,0 +1,21 @@
+question,ground_truth,prediction,path
+is there evidence of opacity in this image?,yes,no,D:\cxr-aals-project\data\raw\mimic_live\files\p10\p10729873\s56840381\b2a60c1d-f26baf95-7b0517b6-1727a10f-40467087.dcm
+is there evidence of any abnormalities in this image?,no,yes,D:\cxr-aals-project\data\raw\mimic_live\files\p10\p10727301\s52805533\a3c77bff-7ed6212f-dc722079-9e0c6b6f-bd0d5ede.dcm
+is this AP view?,no,no,D:\cxr-aals-project\data\raw\mimic_live\files\p10\p10003299\s50536653\69c64be9-ed77fb62-7fad1785-d91de463-0fbf5c4b.dcm
+is there consolidation in the left hemithorax area?,no,yes,D:\cxr-aals-project\data\raw\mimic_live\files\p10\p10533554\s51650480\61ba58e4-ba9508ae-740d40d7-63c21117-a961584d.dcm
+what abnormalities are seen in this image?,"effusion,hydro pneumothorax,opacity",x ray,D:\cxr-aals-project\data\raw\mimic_live\files\p10\p10532853\s52292676\729b5748-eaa3fff6-23e47a9a-c9b313ff-3a4105a6.dcm
+where is the atelectasis?,right lower lobe area,chest,D:\cxr-aals-project\data\raw\mimic_live\files\p10\p10532853\s51807616\af26e7c0-90b13063-0476bc2d-5b82d9bf-1f447cea.dcm
+what abnormalities are seen in this image?,kyphosis,x ray,D:\cxr-aals-project\data\raw\mimic_live\files\p10\p10000898\s54205396\b75df1bd-0f22d631-52d73526-2ae7b85a-d843b39d.dcm
+what type is the sarcoidosis?,scattered,x ray,D:\cxr-aals-project\data\raw\mimic_live\files\p10\p10003019\s57194088\32bd8fcd-5b37c860-010840d7-71d0e461-ebf379cf.dcm
+what level is the low lung volume?,low,lower,D:\cxr-aals-project\data\raw\mimic_live\files\p10\p10000935\s56164612\8e3f2822-0c1d4b71-2a265bbf-5b96e531-ccf5fa30.dcm
+what abnormalities are seen in this image?,"atelectasis,pleural effusion,pneumonia,opacity",x ray,D:\cxr-aals-project\data\raw\mimic_live\files\p10\p10004235\s54234360\2af702f0-3c2b86f3-82e2112b-7f449f3d-dde1c122.dcm
+is there evidence of pneumothorax in this image?,no,no,D:\cxr-aals-project\data\raw\mimic_live\files\p10\p10727301\s52805533\a3c77bff-7ed6212f-dc722079-9e0c6b6f-bd0d5ede.dcm
+is there vascular congestion in the pulmonary area?,yes,yes,D:\cxr-aals-project\data\raw\mimic_live\files\p10\p10003502\s57641661\b410634d-0e4278d7-9c9b3561-8f5e5fc4-34a6aac8.dcm
+what level is the pleural effusion?,moderate,upper,D:\cxr-aals-project\data\raw\mimic_live\files\p10\p10534245\s53498390\320f14a7-c36a7b08-9ee62590-58d2fb1a-ff50c12c.dcm
+what type is the atelectasis?,persistent,x ray,D:\cxr-aals-project\data\raw\mimic_live\files\p10\p10002428\s56836542\471418ab-0bfd6700-6bb770d0-07f7f6a3-2ce2d9c2.dcm
+is there evidence of consolidation in this image?,no,no,D:\cxr-aals-project\data\raw\mimic_live\files\p10\p10003019\s50543252\3f4a324f-7967a6b4-91edf0c8-94fbefd4-32402065.dcm
+is there evidence of any abnormalities in this image?,yes,yes,D:\cxr-aals-project\data\raw\mimic_live\files\p10\p10532853\s51807616\af26e7c0-90b13063-0476bc2d-5b82d9bf-1f447cea.dcm
+where is the atelectasis?,bibasilar area,chest,D:\cxr-aals-project\data\raw\mimic_live\files\p10\p10003400\s55177950\df9394ad-02389c41-a06dc228-9ddc338e-305ab921.dcm
+what abnormalities are seen in this image?,"pulmonary edema,pleural effusion,cardiomegaly",x ray,D:\cxr-aals-project\data\raw\mimic_live\files\p10\p10000980\s58206436\54affd39-8bf24209-232bac8a-df6c277a-398ee8a5.dcm
+is there evidence of any abnormalities in this image?,yes,yes,D:\cxr-aals-project\data\raw\mimic_live\files\p10\p10534245\s56679643\766e7f04-50468d37-483cde8d-60ccdcc0-e6a72cb5.dcm
+is there gastric distention?,no,yes,D:\cxr-aals-project\data\raw\mimic_live\files\p10\p10040284\s50582222\fcf4a0be-dbd98795-c10590c5-e2d713de-8bd97792.dcm
