@@ -24,3 +24,7 @@ results/
 notebooks/*.ipynb
 cookies.txt
 download.py
+
+research_data/*.pkl
+research_data/*.npy
+research_data/*.npz
